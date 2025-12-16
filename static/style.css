@@ -1,0 +1,478 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-image: url("/static/background.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: rgba(0,0,0,0.8);
+}
+
+.logo { font-size: 22px; font-weight: bold; }
+
+.dots-menu { position: relative; cursor: pointer; }
+
+.dropdown {
+    display: none;
+    position: absolute;
+    right: 0;
+    background: black;
+    border-radius: 10px;
+}
+
+.dropdown a {
+    display: block;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.dropdown a:hover { background: crimson; }
+
+.show { display: block; }
+/* PROJECT TITLE ON LOGIN */
+.project-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+.project-subtitle {
+    font-size: 14px;
+    opacity: 0.85;
+    margin-bottom: 25px;
+}
+
+
+/* HOME */
+.home {
+    text-align: center;
+    padding: 80px 20px;
+    background: rgba(0,0,0,0.6);
+    min-height: 100vh;
+}
+
+/* CARD GRID */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+    gap: 25px;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+/* MOOD CARD */
+.mood-card {
+    height: 150px;
+    border-radius: 20px;
+    border: none;
+    font-size: 40px;
+    cursor: pointer;
+    color: white;
+    background: rgba(255,255,255,0.2);
+}
+
+.mood-card span { display: block; font-size: 18px; }
+
+/* MOVIE CARD */
+.movie-card {
+    background: rgba(255,255,255,0.15);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.movie-card img {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+/* MOVIE NAME CARD (TEXT ONLY) */
+.movie-name-card {
+    background: rgba(255,255,255,0.18);
+    padding: 25px;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+    transition: 0.3s ease;
+    cursor: default;
+}
+
+.movie-name-card:hover {
+    background: rgba(255,255,255,0.3);
+    transform: translateY(-5px);
+}
+/* MOVIE INFO CARD */
+.movie-info-card {
+    background: rgba(255,255,255,0.18);
+    padding: 22px;
+    border-radius: 18px;
+    text-align: left;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+    transition: 0.3s ease;
+}
+
+.movie-info-card:hover {
+    transform: translateY(-6px);
+    background: rgba(255,255,255,0.28);
+}
+
+.movie-info-card h3 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+/* GENRE TAG */
+.genre-tag {
+    display: inline-block;
+    background: crimson;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-right: 8px;
+}
+
+/* YEAR TAG */
+.year-tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.25);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* OVERVIEW */
+.movie-info-card p {
+    margin-top: 12px;
+    font-size: 14px;
+    line-height: 1.5;
+    opacity: 0.95;
+}
+
+/* ANIMATION */
+.animate {
+    animation: fadeUp 0.7s ease both;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* BACK BUTTON */
+.back-btn {
+    display: inline-block;
+    margin-top: 30px;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+
+/* LOGIN PAGE – LIGHTER & CLEARER */
+.login-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* lighter transparent overlay */
+    background: rgba(0, 0, 0, 0.35);
+}
+
+.login-card {
+    width: 360px;
+    padding: 40px 35px;
+    border-radius: 22px;
+
+    /* lighter glass effect */
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(10px);
+
+    text-align: center;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.25);
+}
+
+/* TITLE */
+.project-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.project-subtitle {
+    font-size: 14px;
+    color: #f0f0f0;
+    margin-bottom: 22px;
+}
+
+/* MAIN TITLE */
+.main-title {
+    font-size: 44px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+/* OVERVIEW IMAGE */
+.overview-image {
+    width: 320px;
+    margin: 25px 0;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+/* SPLIT LAYOUT */
+.split-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+/* LEFT TEXT */
+.hero-text {
+    width: 55%;
+}
+
+/* RIGHT IMAGE */
+.hero-image {
+    width: 45%;
+    text-align: right;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 380px;
+    border-radius: 18px;
+    box-shadow: 0 20px 35px rgba(0,0,0,0.45);
+}
+
+/* RESPONSIVE (MOBILE) */
+@media (max-width: 900px) {
+    .split-layout {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text,
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image {
+        text-align: center;
+    }
+}
+
+
+/* INPUTS */
+.login-card input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+/* BUTTON */
+.login-card button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: crimson;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-card button:hover {
+    background: darkred;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+    color: white;
+    text-decoration: none;
+    background: crimson;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.login-btn:hover {
+    background: darkred;
+}
+
+/* OVERVIEW HERO */
+.overview-hero {
+    height: calc(100vh - 70px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0,0,0,0.55);
+}
+
+/* OVERVIEW CARD */
+.overview-card {
+    max-width: 700px;
+    padding: 50px;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(12px);
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+}
+
+.overview-card h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.tagline {
+    font-size: 16px;
+    margin-bottom: 30px;
+    opacity: 0.95;
+}
+
+/* FEATURES */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px,1fr));
+    gap: 15px;
+}
+
+.feature {
+    background: rgba(255,255,255,0.3);
+    padding: 15px;
+    border-radius: 15px;
+    font-size: 14px;
+}
+
+/* SITE HEADER */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+    background: rgba(0,0,0,0.7);
+}
+
+.site-logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+
+    /* lighter overlay for brighter background */
+    background: rgba(0, 0, 0, 0.35);
+}
+
+
+.hero-content {
+    width: 100%;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-image {
+    width: 20%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* INFO SECTIONS */
+.info-section {
+    padding: 70px 80px;
+    background: rgba(0,0,0,0.7);
+}
+
+.info-section.dark {
+    background: rgba(0,0,0,0.85);
+}
+
+.info-section h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.info-section p, .info-section li {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* FEATURES */
+.features-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 20px;
+}
+
+.features-list div {
+    background: rgba(255,255,255,0.15);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 25px;
+    background: rgba(0,0,0,0.9);
+}
+
+/* ANIMATION */
+.animate {
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* ANIMATION */
+.animate {
+    animation: fadeUp 0.6s ease;
+}
+
+@keyframes fadeUp {
+    from { opacity:0; transform:translateY(30px); }
+    to { opacity:1; transform:translateY(0); }
+}

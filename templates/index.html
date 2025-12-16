@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FeelingFlix</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="stylesheet"
+     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">🎬 FeelingFlix</div>
+    <div class="dots-menu">
+        <i class="fas fa-ellipsis-v" onclick="toggleMenu()"></i>
+        <div class="dropdown" id="dropdownMenu">
+            <a href="/">Home</a>
+            <a href="/home">Home</a>
+
+            <a href="#about">About</a>
+            <a href="/logout">Logout</a>
+        </div>
+    </div>
+</div>
+
+<section class="home">
+    <h1>Select Your Mood</h1>
+
+    <div class="card-container">
+        {% for mood, emoji in {
+        'happy':'😊','sad':'😢','angry':'😠','relaxed':'😌','romantic':'❤️','excited':'🤩'
+        }.items() %}
+        <form action="/recommend" method="post">
+            <input type="hidden" name="mood" value="{{ mood }}">
+            <button class="mood-card animate">{{ emoji }}<span>{{ mood|capitalize }}</span></button>
+        </form>
+        {% endfor %}
+    </div>
+</section>
+
+
+<script>
+function toggleMenu(){
+    document.getElementById("dropdownMenu").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
